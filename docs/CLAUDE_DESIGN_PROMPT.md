@@ -1,14 +1,4 @@
-# Claude Design prompt — PortScout UI exploration
-
-Paste the block below into Claude Design. It's self-contained. Everything after the
-`---` is the prompt; the notes above it are just for you.
-
-**How to use:** feed it as-is for a first pass. Then iterate with follow-ups like
-"tighten the density," "show the pkexec confirm state," "try a variant where the
-resolve-port box is the primary hero element." The prompt asks for a few states up
-front so you have something to react to.
-
----
+# Design — PortScout UI exploration
 
 Design the UI for **PortScout**, a local-first Linux desktop utility that lists
 active network ports and lets the user kill the process bound to each one. It's a
